@@ -9,6 +9,7 @@ Download archive with pre-built binaries for your system [here](https://github.c
 After you have downloaded suitable archive with binaries, unpack ipfs.exe to some folder. 
 Then you will need to run it in a PowerShell. To do that from the start menu, click start, type PowerShell and then click Windows PowerShell. It will open Windows PowerShell window.
 ![img](https://i.imgur.com/lMkbzOK.png)
+
 Now you need to navigate you PowerShell to the folder, which you used to unpack binaries. To do that you'll need to locate full path to that folder. Inside the folder, press ctrl+L shortcut to highlight folder's full path, then copy the highlighted text. 
 ![img](https://i.imgur.com/EO67LFA.png)
 ![img](https://i.imgur.com/1HdUCBo.png)
