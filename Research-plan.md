@@ -1,0 +1,24 @@
+# Research plan
+
+Casper API makes research in several topics to develop stable and secure decentralized storage system. There is a plan of our research.
+
+## Validation of files, stored by providers
+
+Current version is based on Leslie Lamport algorithm for Byzantine Generals' Problem to allow providers find consensus about stored file integrity.
+
+## Splitting files into chunks
+
+That technology allows to speedup user file download from providers.
+
+## Certificate authority
+
+## Rest API
+
+## NAT traversal
+
+## VPN support
+
+## Access rights to files
+
+## Reputation system for providers
+
