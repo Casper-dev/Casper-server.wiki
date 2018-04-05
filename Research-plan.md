@@ -24,6 +24,8 @@ That technology allows to speedup user file download from providers.
 
 ## Reputation system for providers
 
+## Blockchain operations encryption
+
 ## DApp catalog storage
 
 ## Blockchain ledgers storage
