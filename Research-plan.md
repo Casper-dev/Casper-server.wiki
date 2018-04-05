@@ -18,7 +18,14 @@ That technology allows to speedup user file download from providers.
 
 ## VPN support
 
+## CDN support
+
 ## Access rights to files
 
 ## Reputation system for providers
 
+## DApp catalog storage
+
+## Blockchain ledgers storage
+
+## Casper API protocols efficency
