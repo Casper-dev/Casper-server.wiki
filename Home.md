@@ -1,1 +1,1 @@
-Welcome to the Casper-server wiki!
+Welcome to the Casper API Documentation!
