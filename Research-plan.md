@@ -24,6 +24,8 @@ That technology allows to speedup user file download from providers.
 
 ## Reputation system for providers
 
+Algorithm [EigenTrust](https://en.wikipedia.org/wiki/EigenTrust) allows to score providers inside peer-to-peer system based on result of integractions between them and users.
+
 ## Blockchain operations encryption
 
 ## DApp catalog storage
